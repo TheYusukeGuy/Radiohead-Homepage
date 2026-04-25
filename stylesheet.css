@@ -1,0 +1,109 @@
+body {
+    margin: 0px;
+    text-align: center;
+    font-family: "Sour Gummy", sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+#hero {
+    background-image: url("images/radiohead.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 120px;
+}
+
+#albums {
+    background: linear-gradient(#000000, #001233);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#albums-title {
+    margin: 40px 0px 15px 0px;
+    padding: 8px 50px;
+    border-radius: 20px;
+    background-color: #33415C;
+}
+
+#album-items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    margin-bottom: 20px;
+}
+
+.album-item {
+    width: 250px;
+    margin: 25px 30px 25px 30px;
+    border-radius: 5px;
+    background-color: #023E7D;
+    box-shadow: 0px 0px 10px #7D8597;
+    text-shadow: 0px 0px 40px #ffffff;
+    padding: 5px 10px;
+}
+
+.album-item:hover {
+    box-shadow: 0px 0px 20px #7D8597;
+}
+
+.album-image {
+    width: 100px;
+    height: 100px;
+    border: 3px solid #22333B;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.album-label {
+    height: 30px;
+    margin-bottom: 10px;
+}
+
+.album-description {
+    height: 70px;
+    margin: 0px;
+}
+
+.album-recommended-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 50px;
+}
+
+#band-section {
+    background-color: #001233;
+    padding: 50px;
+}
+
+#band-card {
+    display: flex;
+    padding: 20px 15px;
+    background-color: #5C677D;
+    border: 3px solid purple;
+    text-shadow: 0px 0px 50px #001233;
+    color: #001233;
+    border-radius: 8px;
+}
+
+#band-image {
+    height: 300px;
+    width: 100%;
+    border: 2px solid purple;
+    border-radius: 8px;
+}
+
+#band-info {
+    height: 300px;
+    padding: 0px 10px;
+}
+
+#band-info-description {
+    font-size: larger;
+}
